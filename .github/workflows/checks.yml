@@ -83,6 +83,9 @@ jobs:
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           title="Weekly source check failed"
+          # Create the label on first use, so the job doesn't depend on a manual setup step.
+          gh label create freshness -R "$GITHUB_REPOSITORY" --color FBCA04 \
+            --description "Broken, retired or stale sources" --force
           existing=$(gh issue list -R "$GITHUB_REPOSITORY" --label freshness --state open --search "\"$title\" in:title" --json number -q '.[0].number')
           body="The scheduled check found broken, retired or stale sources: $RUN_URL
 
