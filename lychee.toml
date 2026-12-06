@@ -31,6 +31,9 @@ exclude = [
   '^https://humanists\.uk/',
   '^https://understandinghumanism\.org\.uk/',
   '^https://www\.ceopeducation\.co\.uk/',
+  # Shows scripted requests a Cloudflare challenge since late November 2026; the apology guide
+  # was checked in a browser on 2026-12-06.
+  '^https://www\.spso\.org\.uk/',
   # Answers scripted requests with HTTP 404, even for its home page (checked 2026-11-22). The
   # cited press releases and the dark patterns report were checked in a browser-like fetch.
   '^https://www\.ftc\.gov/',
