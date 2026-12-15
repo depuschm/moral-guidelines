@@ -52,6 +52,25 @@ exclude = [
   # Temporarily unavailable: pages that disappeared but may come back. They stay cited, and
   # the source re-check (.claude/skills/reverify-sources) looks at them again each time and
   # removes them from this list once they're back. Give each the date and the reason.
+  # 2026-12-15: the whole spj.org site has answered every request with Cloudflare error 520
+  # (its server failing) since 2026-12-06. No move notice was found; the SPJ Code of Ethics is
+  # still listed by search engines.
+  '^https://www\.spj\.org/spj-code-of-ethics/$',
+  # 2026-12-15: jainpedia.org (Institute of Jainology) has dropped every connection since
+  # 2026-12-06; the domain still resolves. The Institute's own site, jainology.org, has no
+  # notice of a move or closure, and its JAINpedia pages are news, not the encyclopedia.
+  '^https://jainpedia\.org/article/themes/practices/monks-and-nuns/giving-alms/$',
+  '^https://jainpedia\.org/article/themes/principles/jain-beliefs/non-violence/$',
+  '^https://jainpedia\.org/article/themes/principles/jain-beliefs/vows/$',
+  '^https://jainpedia\.org/article/themes/principles/sacred-writings/tattvartha-sutra/$',
+  '^https://jainpedia\.org/article/themes/principles/sects/$',
+  '^https://jainpedia\.org/article/themes/principles/sects/digambara/$',
+  '^https://jainpedia\.org/article/themes/principles/sects/non-sectarian-movements/anuvrat-movement/$',
+  '^https://jainpedia\.org/article/themes/principles/sects/svetambara/$',
+  '^https://jainpedia\.org/glossary/aparigraha/$',
+  # 2026-12-15: stepupprogram.org (University of Arizona's Step UP! programme) has dropped every
+  # connection since 2026-12-06; the domain still resolves, and no move notice was found.
+  '^https://stepupprogram\.org/how/additional-strategies-for-effective-helping/$',
   # Template placeholders.
   '^https://example\.com/',
 ]
