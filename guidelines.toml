@@ -7,3 +7,13 @@ guideline_dirs = ["general", "specific", "traditions"]
 # Sites that lychee.toml excludes only because they're unreliable from GitHub-hosted runners.
 # verify_sources.py still checks them: a timeout doesn't fail there, while a missing or retired page does.
 still_checked = ["https://www.saet.ac.uk/"]
+
+[ranking]
+highest_rule_level = "Fundamental"
+lowest_rule_level = "Situational"
+tools_section = "How to apply"
+tools_label = "Supported by"
+tools_note = "*Supported by* lists practices and tools from the files' \"How to apply\" sections that help you follow the rule."
+cite_note = "Cite rules by ID in reviews, decision records and discussions, for example `HON-1`."
+checklist_note = "Copy this list into a product or design review, a project kickoff, a team charter or your own reflection, and tick what applies."
+checklist_tools_note = "*Supported by* names practices and tools that help you follow the rule (see the file's \"How to apply\" section)."
