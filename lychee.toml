@@ -58,6 +58,9 @@ exclude = [
 [hosts."jainpedia.org"]
 headers = { "User-Agent" = "link-checker/1.0" }
 
+[hosts."opensource.org"]
+headers = { "User-Agent" = "link-checker/1.0" }
+
 [hosts."stepupprogram.org"]
 headers = { "User-Agent" = "link-checker/1.0" }
 
