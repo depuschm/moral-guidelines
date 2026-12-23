@@ -36,6 +36,9 @@ exclude = [
   # Shows scripted requests a Cloudflare challenge since December 2026; the Global Charter of
   # Ethics for Journalists was checked in a browser on 2026-12-15.
   '^https://www\.ifj\.org/',
+  # Shows scripted requests a Cloudflare challenge since 2026-12-20, whatever client name they
+  # send. The cited pages were last read on 2026-11-22.
+  '^https://ico\.org\.uk/',
   # Answers scripted requests with HTTP 404, even for its home page (checked 2026-11-22). The
   # cited press releases and the dark patterns report were checked in a browser-like fetch.
   '^https://www\.ftc\.gov/',
