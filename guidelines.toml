@@ -1,0 +1,9 @@
+# This repository's settings for the shared scripts of https://github.com/depuschm/guidelines-tooling
+# (see its README.md, "Settings").
+
+guideline_dirs = ["general", "specific", "traditions"]
+
+[sources]
+# Sites that lychee.toml excludes only because they're unreliable from GitHub-hosted runners.
+# verify_sources.py still checks them: a timeout doesn't fail there, while a missing or retired page does.
+still_checked = ["https://www.saet.ac.uk/"]
