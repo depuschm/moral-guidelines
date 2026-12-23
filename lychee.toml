@@ -26,7 +26,6 @@ exclude = [
   '^https://www\.acm\.org/',
   # Answer scripts with 403 or a challenge page; the cited pages were checked in a browser-like
   # fetch on 2026-11-22.
-  '^https://www\.w3\.org/',
   '^https://academic\.oup\.com/',
   '^https://humanists\.uk/',
   '^https://understandinghumanism\.org\.uk/',
@@ -55,25 +54,7 @@ exclude = [
   # Temporarily unavailable: pages that disappeared but may come back. They stay cited, and
   # the source re-check (.claude/skills/reverify-sources) looks at them again each time and
   # removes them from this list once they're back. Give each the date and the reason.
-  # 2026-12-15: the whole spj.org site has answered every request with Cloudflare error 520
-  # (its server failing) since 2026-12-06. No move notice was found; the SPJ Code of Ethics is
-  # still listed by search engines.
-  '^https://www\.spj\.org/spj-code-of-ethics/$',
-  # 2026-12-15: jainpedia.org (Institute of Jainology) has dropped every connection since
-  # 2026-12-06; the domain still resolves. The Institute's own site, jainology.org, has no
-  # notice of a move or closure, and its JAINpedia pages are news, not the encyclopedia.
-  '^https://jainpedia\.org/article/themes/practices/monks-and-nuns/giving-alms/$',
-  '^https://jainpedia\.org/article/themes/principles/jain-beliefs/non-violence/$',
-  '^https://jainpedia\.org/article/themes/principles/jain-beliefs/vows/$',
-  '^https://jainpedia\.org/article/themes/principles/sacred-writings/tattvartha-sutra/$',
-  '^https://jainpedia\.org/article/themes/principles/sects/$',
-  '^https://jainpedia\.org/article/themes/principles/sects/digambara/$',
-  '^https://jainpedia\.org/article/themes/principles/sects/non-sectarian-movements/anuvrat-movement/$',
-  '^https://jainpedia\.org/article/themes/principles/sects/svetambara/$',
-  '^https://jainpedia\.org/glossary/aparigraha/$',
-  # 2026-12-15: stepupprogram.org (University of Arizona's Step UP! programme) has dropped every
-  # connection since 2026-12-06; the domain still resolves, and no move notice was found.
-  '^https://stepupprogram\.org/how/additional-strategies-for-effective-helping/$',
+  # (none at the moment)
   # Template placeholders.
   '^https://example\.com/',
 ]
@@ -90,3 +71,18 @@ exclude_path = [
 [hosts."github.com"]
 concurrency = 2
 request_interval = "500ms"
+
+# These sites refuse the browser-like user_agent above when a script sends it (dropped connections,
+# HTTP 403 or 520), but answer a client that says it is a script (checked 2026-12-23).
+# scripts/verify_sources.py reads these settings too.
+[hosts."jainpedia.org"]
+headers = { "User-Agent" = "link-checker/1.0" }
+
+[hosts."stepupprogram.org"]
+headers = { "User-Agent" = "link-checker/1.0" }
+
+[hosts."www.spj.org"]
+headers = { "User-Agent" = "link-checker/1.0" }
+
+[hosts."www.w3.org"]
+headers = { "User-Agent" = "link-checker/1.0" }

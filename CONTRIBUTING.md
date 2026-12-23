@@ -179,7 +179,7 @@ CI runs the same checks on every push and pull request, and weekly to catch link
 
 ### Sites that block automated link checks
 
-Some sites return `403` to bots even when the page exists. They are listed in [`lychee.toml`](lychee.toml) under `exclude`. Check those links by hand, and only add a domain to the list after confirming in a browser that the page works.
+Some sites return `403` to bots even when the page exists. They are listed in [`lychee.toml`](lychee.toml) under `exclude`. Check those links by hand, and only add a domain to the list after confirming in a browser that the page works. Some sites refuse only the browser-like client name the checks send, and answer a plain `curl -sL <url>`. Don't exclude those: set a `User-Agent` for the host under `[hosts]` in the same file.
 
 ### Pages that move or disappear
 
