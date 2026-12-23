@@ -27,6 +27,8 @@ If the page is there:
 - **Content changed**: reword the affected rules to match, or find a better source. Follow the `add-guideline` skill for new sources (verify, score). A rule keeps its ID when reworded.
 - **It redirects permanently (MOVED)**: handle it as a moved page, in step 1 below.
 
+If the check reports a site as down or blocked, first try a plain `curl -sL <url>`. Some sites refuse only the browser-like client name the checks send. If the page answers, it isn't down: set a `User-Agent` for that host under `[hosts]` in `lychee.toml`, and don't park or exclude it.
+
 If the page is broken, retired or missing, go through these steps in order, and stop at the first that applies:
 
 1. **Look for a new address first.** Moving is the most common reason a page disappears, much more common than a page being retired, so don't park or remove a page until you have looked. Check:

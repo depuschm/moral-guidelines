@@ -41,7 +41,7 @@ Scope: owning what you do and its foreseeable consequences; admitting mistakes, 
 
 - `6` [Apologies](https://www.ombudsman.vic.gov.au/learn-from-us/practice-guides/apologies-guide/) (Victorian Ombudsman, Australia): a guide with templates to the six Rs of an effective apology: recognition, responsibility, regret, reasons, redress and release. Supports `ACCT-2`, `ACCT-3` and `ACCT-4`.
 - `5` [Protect](https://protect-advice.org.uk/) (UK whistleblowing charity): a free, confidential advice line on whether a concern counts as whistleblowing, where to raise it and what legal protection you have. Supports `ACCT-9` and `ACCT-10`.
-- `5` [Additional Strategies for Effective Helping](https://stepupprogram.org/how/additional-strategies-for-effective-helping/) (Step UP!): bystander strategies for emergencies and slower situations, direct, distract, delegate and delay, guided by the SEEK model: safe, early, effective and kind. Supports `ACCT-11`.
+- `5` [Additional Strategies for Effective Helping](https://stepupprogram.org/how/additional-strategies-for-effective-helping/) (Step UP!): bystander strategies for emergencies and slower situations, direct, distract, delegate, delay and document, guided by the SEEK model: safe, early, effective and kind. Supports `ACCT-11`.
 
 ## Open questions
 

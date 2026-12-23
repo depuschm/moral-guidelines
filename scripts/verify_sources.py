@@ -48,12 +48,24 @@ SLOW_HOST_PAUSE = 0.5
 HOST_SLOTS = {host: threading.BoundedSemaphore(limit) for host, limit in SLOW_HOSTS.items()}
 
 
-def excluded_patterns():
+def lychee_config():
     config = rank.ROOT / "lychee.toml"
     if not config.exists():
-        return []
+        return {}
     with config.open("rb") as handle:
-        return [re.compile(pattern) for pattern in tomllib.load(handle).get("exclude", [])]
+        return tomllib.load(handle)
+
+
+def excluded_patterns():
+    return [re.compile(pattern) for pattern in lychee_config().get("exclude", [])]
+
+
+# Some sites refuse USER_AGENT; lychee.toml sets another one for them under [hosts."<name>"].
+HOST_USER_AGENTS = {
+    host: settings["headers"]["User-Agent"]
+    for host, settings in lychee_config().get("hosts", {}).items()
+    if "User-Agent" in settings.get("headers", {})
+}
 
 
 def normalise(url):
@@ -106,7 +118,8 @@ def fetch_now(url, attempts):
     for attempt in range(attempts):
         redirects = RecordingRedirects()
         opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()), redirects)
-        request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "text/html,*/*"})
+        user_agent = HOST_USER_AGENTS.get(urllib.parse.urlsplit(url).netloc.lower(), USER_AGENT)
+        request = urllib.request.Request(url, headers={"User-Agent": user_agent, "Accept": "text/html,*/*"})
         try:
             with opener.open(request, timeout=30) as response:
                 body = response.read(300_000).decode("utf-8", errors="replace")
