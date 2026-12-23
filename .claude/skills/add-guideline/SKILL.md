@@ -53,7 +53,7 @@ Score every new source and rule from 1 to 10 using the criteria tables in [RANKI
 
 - `README.md`: the general, domain or traditions table or list.
 - `general/README.md`, `specific/README.md` or `traditions/README.md`.
-- For a new domain: the detection table in `skills/ethics-review/SKILL.md`, and an icon in `NAV_ICONS` in `scripts/build_site.py`.
+- For a new domain: the detection table in `skills/ethics-review/SKILL.md`, and an icon in `NAV_ICONS` in `scripts/site_extras.py`.
 - New abbreviations: `GLOSSARY.md`.
 
 ## 7. Check
