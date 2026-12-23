@@ -47,6 +47,10 @@ exclude = [
   '^https://ora\.ox\.ac\.uk/',
   '^https://www\.unwomen\.org/',
   '^https://datascience\.codata\.org/',
+  # Has shown scripted requests a Cloudflare challenge (403), from GitHub-hosted runners and from
+  # elsewhere, since 20 December 2026. Search engines still list the pages, which were last read on
+  # 2026-11-22. Remove this line if the challenge goes away.
+  '^https://ico\.org\.uk/',
   # Forbids automated access by its terms; cite another edition instead (see CONTRIBUTING.md).
   '^https://ctext\.org/',
   # This repository's own website. It's deployed after this check runs, and the strict
