@@ -15,7 +15,7 @@ This file is generated from [sources.csv](sources.csv) by `python3 scripts/rank.
 | 10 | [CERT/CC, The CERT Guide to Coordinated Vulnerability Disclosure](https://certcc.github.io/CERT-Guide-to-CVD/) | [specific/security](specific/security/README.md) | 2026-11-22 |
 | 10 | [International Council of Nurses, The ICN Code of Ethics for Nurses](https://www.icn.ch/sites/default/files/2024-12/ICN_Code-of-Ethics_EN_Web.pdf) | [specific/healthcare](specific/healthcare/README.md) | 2026-11-22 |
 | 10 | [International Federation of Journalists, Global Charter of Ethics for Journalists](https://www.ifj.org/who/rules-and-policy/global-charter-of-ethics-for-journalists) | [specific/journalism](specific/journalism/README.md) | 2026-11-22 |
-| 10 | [Society of Professional Journalists, SPJ Code of Ethics](https://www.spj.org/spj-code-of-ethics/) | [specific/journalism](specific/journalism/README.md) | 2026-11-22 |
+| 10 | [Society of Professional Journalists, SPJ Code of Ethics](https://www.spj.org/spj-code-of-ethics/) | [specific/journalism](specific/journalism/README.md) | 2026-12-23 |
 | 10 | [UN, Universal Declaration of Human Rights](https://www.un.org/en/about-us/universal-declaration-of-human-rights) | [general](general/README.md), [general/fairness](general/fairness.md), [general/harm-and-care](general/harm-and-care.md), [general/human-rights](general/human-rights.md), [general/relationships](general/relationships.md), [general/respect-and-consent](general/respect-and-consent.md), [specific/games](specific/games/README.md), [specific/online](specific/online/README.md), [specific/workplace](specific/workplace/README.md) | 2026-11-22 |
 | 10 | [UNESCO, Recommendation on the Ethics of Artificial Intelligence](https://www.unesco.org/en/artificial-intelligence/recommendation-ethics) | [specific/ai](specific/ai/README.md) | 2026-11-22 |
 | 10 | [W3C, Web Content Accessibility Guidelines (WCAG) 2.2](https://www.w3.org/TR/WCAG22/) | [specific/design](specific/design/README.md) | 2026-11-22 |
@@ -455,12 +455,12 @@ This file is generated from [sources.csv](sources.csv) by `python3 scripts/rank.
 | 7 | [Internet Encyclopedia of Philosophy, The Golden Rule](https://iep.utm.edu/goldrule/) | [general/harm-and-care](general/harm-and-care.md), [traditions](traditions/README.md) | 2026-11-22 |
 | 7 | [Internet Encyclopedia of Philosophy, Virtue Ethics](https://iep.utm.edu/virtue/) | [general/character](general/character.md) | 2026-11-22 |
 | 7 | [Internet Watch Foundation, Report online child sexual abuse imagery](https://www.iwf.org.uk/en/uk-report/) | [specific/online](specific/online/README.md) | 2026-11-22 |
-| 7 | [Jainpedia, Digambara](https://jainpedia.org/article/themes/principles/sects/digambara/) | [traditions/jainism](traditions/jainism.md) | 2026-11-22 |
-| 7 | [Jainpedia, Non-violence](https://jainpedia.org/article/themes/principles/jain-beliefs/non-violence/) | [traditions/jainism](traditions/jainism.md) | 2026-11-22 |
-| 7 | [Jainpedia, Sects](https://jainpedia.org/article/themes/principles/sects/) | [traditions/jainism](traditions/jainism.md) | 2026-11-22 |
-| 7 | [Jainpedia, Svetambara](https://jainpedia.org/article/themes/principles/sects/svetambara/) | [traditions/jainism](traditions/jainism.md) | 2026-11-22 |
-| 7 | [Jainpedia, Tattvartha-sutra](https://jainpedia.org/article/themes/principles/sacred-writings/tattvartha-sutra/) | [traditions/jainism](traditions/jainism.md) | 2026-11-22 |
-| 7 | [Jainpedia, Vows](https://jainpedia.org/article/themes/principles/jain-beliefs/vows/) | [traditions/jainism](traditions/jainism.md) | 2026-11-22 |
+| 7 | [Jainpedia, Digambara](https://jainpedia.org/article/themes/principles/sects/digambara/) | [traditions/jainism](traditions/jainism.md) | 2026-12-23 |
+| 7 | [Jainpedia, Non-violence](https://jainpedia.org/article/themes/principles/jain-beliefs/non-violence/) | [traditions/jainism](traditions/jainism.md) | 2026-12-23 |
+| 7 | [Jainpedia, Sects](https://jainpedia.org/article/themes/principles/sects/) | [traditions/jainism](traditions/jainism.md) | 2026-12-23 |
+| 7 | [Jainpedia, Svetambara](https://jainpedia.org/article/themes/principles/sects/svetambara/) | [traditions/jainism](traditions/jainism.md) | 2026-12-23 |
+| 7 | [Jainpedia, Tattvartha-sutra](https://jainpedia.org/article/themes/principles/sacred-writings/tattvartha-sutra/) | [traditions/jainism](traditions/jainism.md) | 2026-12-23 |
+| 7 | [Jainpedia, Vows](https://jainpedia.org/article/themes/principles/jain-beliefs/vows/) | [traditions/jainism](traditions/jainism.md) | 2026-12-23 |
 | 7 | [Legal Information Institute, 16 CFR 255.1: General considerations (endorsements)](https://www.law.cornell.edu/cfr/text/16/255.1) | [specific/marketing](specific/marketing/README.md) | 2026-11-22 |
 | 7 | [Legal Information Institute, 16 CFR 255.5: Disclosure of material connections](https://www.law.cornell.edu/cfr/text/16/255.5) | [specific/marketing](specific/marketing/README.md) | 2026-11-22 |
 | 7 | [Legal Information Institute, 16 CFR Part 465: FTC Rule on the Use of Consumer Reviews and Testimonials](https://www.law.cornell.edu/cfr/text/16/part-465) | [specific/marketing](specific/marketing/README.md) | 2026-11-22 |
@@ -841,8 +841,8 @@ This file is generated from [sources.csv](sources.csv) by `python3 scripts/rank.
 | 6 | [International Labour Organization, ILO indicators of forced labour](https://www.ilo.org/publications/ilo-indicators-forced-labour) | [specific/workplace](specific/workplace/README.md) | 2026-11-22 |
 | 6 | [International Labour Organization, The role of digital labour platforms in transforming the world of work (WESO 2021)](https://www.ilo.org/publications/flagship-reports/role-digital-labour-platforms-transforming-world-work) | [specific/workplace](specific/workplace/README.md) | 2026-11-22 |
 | 6 | [Internet Classics Archive, Plato, Apology (tr. Benjamin Jowett)](https://classics.mit.edu/Plato/apology.html) | [general/character](general/character.md) | 2026-11-22 |
-| 6 | [Jainpedia, Anuvrat Movement](https://jainpedia.org/article/themes/principles/sects/non-sectarian-movements/anuvrat-movement/) | [traditions/jainism](traditions/jainism.md) | 2026-11-22 |
-| 6 | [Jainpedia, Giving alms](https://jainpedia.org/article/themes/practices/monks-and-nuns/giving-alms/) | [traditions/jainism](traditions/jainism.md) | 2026-11-22 |
+| 6 | [Jainpedia, Anuvrat Movement](https://jainpedia.org/article/themes/principles/sects/non-sectarian-movements/anuvrat-movement/) | [traditions/jainism](traditions/jainism.md) | 2026-12-23 |
+| 6 | [Jainpedia, Giving alms](https://jainpedia.org/article/themes/practices/monks-and-nuns/giving-alms/) | [traditions/jainism](traditions/jainism.md) | 2026-12-23 |
 | 6 | [Journal of Buddhist Ethics, Analayo, The Revival of the Bhikkhuni Order and the Decline of the Sasana](https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/revival-bhikkhuni.pdf) | [traditions/buddhism](traditions/buddhism.md) | 2026-11-22 |
 | 6 | [legislation.gov.uk, Sexual Offences Act 2003, section 74](https://www.legislation.gov.uk/ukpga/2003/42/section/74) | [general/respect-and-consent](general/respect-and-consent.md) | 2026-11-22 |
 | 6 | [Markkula Center for Applied Ethics, Thinking Ethically](https://www.scu.edu/ethics/ethics-resources/ethical-decision-making/thinking-ethically/) | [general/moral-theories](general/moral-theories.md), [general/reasoning](general/reasoning.md) | 2026-11-22 |
@@ -893,8 +893,8 @@ This file is generated from [sources.csv](sources.csv) by `python3 scripts/rank.
 | 6 | [UNESCO, Media and Information Literacy](https://www.unesco.org/en/media-information-literacy) | [specific/online](specific/online/README.md) | 2026-11-22 |
 | 6 | [UNICEF, Convention on the Rights of the Child: children's version](https://www.unicef.org/child-rights-convention/convention-text-childrens-version) | [general/human-rights](general/human-rights.md) | 2026-11-22 |
 | 6 | [University of Cambridge Apollo, Barua, Revisiting the Gandhi-Ambedkar Debates over 'Caste'](https://www.repository.cam.ac.uk/items/0eb79425-9b96-46a9-b6ba-e94d58f25d89) | [traditions/hinduism](traditions/hinduism.md) | 2026-11-22 |
-| 6 | [UNODC, Module Series on Anti-Corruption, Module 4: Public Sector Corruption (PDF)](https://grace.unodc.org/grace/uploads/documents/academics/Anti-Corruption_Module_4_Public_Sector_Corruption.pdf) | [specific/public-service](specific/public-service/README.md) | 2026-12-23 |
-| 6 | [UNODC, Module Series on Anti-Corruption, Module 5: Private Sector Corruption (PDF)](https://grace.unodc.org/grace/uploads/documents/academics/Anti-Corruption_Module_5_Private_Sector_Corruption.pdf) | [specific/business](specific/business/README.md) | 2026-12-23 |
+| 6 | [UNODC Module Series on Anti-Corruption, Module 4: Public Sector Corruption](https://grace.unodc.org/grace/uploads/documents/academics/Anti-Corruption_Module_4_Public_Sector_Corruption.pdf) | [specific/public-service](specific/public-service/README.md) | 2026-12-23 |
+| 6 | [UNODC Module Series on Anti-Corruption, Module 5: Private Sector Corruption](https://grace.unodc.org/grace/uploads/documents/academics/Anti-Corruption_Module_5_Private_Sector_Corruption.pdf) | [specific/business](specific/business/README.md) | 2026-12-23 |
 | 6 | [US Centers for Medicare & Medicaid Services, Open Payments](https://www.cms.gov/priorities/key-initiatives/open-payments) | [specific/healthcare](specific/healthcare/README.md) | 2026-11-22 |
 | 6 | [US Federal Trade Commission, FTC Seeks Public Comment in Response to Advance Notice of Proposed Rulemaking Regarding Negative Option Marketing Practices](https://www.ftc.gov/news-events/news/press-releases/2026/03/ftc-seeks-public-comment-response-advance-notice-proposed-rulemaking-regarding-negative-option) | [specific/design](specific/design/README.md) | 2026-11-22 |
 | 6 | [VIA Institute on Character, The 24 Character Strengths](https://www.viacharacter.org/character-strengths) | [general/character](general/character.md) | 2026-11-22 |
@@ -933,7 +933,7 @@ This file is generated from [sources.csv](sources.csv) by `python3 scripts/rank.
 | 5 | [GO FAIR Foundation, FAIR Principles](https://www.gofair.foundation/fair-principles) | [specific/data](specific/data/README.md) | 2026-11-22 |
 | 5 | [Greenhouse Gas Protocol, About Us](https://ghgprotocol.org/about-us) | [general/environment](general/environment.md) | 2026-11-22 |
 | 5 | [International Labour Organization, Rules of the Game (centenary edition 2019)](https://www.ilo.org/publications/rules-game-introduction-standards-related-work-international-labour) | [specific/workplace](specific/workplace/README.md) | 2026-11-22 |
-| 5 | [Jainpedia, Glossary: Aparigraha](https://jainpedia.org/glossary/aparigraha/) | [traditions/jainism](traditions/jainism.md) | 2026-11-22 |
+| 5 | [Jainpedia, Glossary: Aparigraha](https://jainpedia.org/glossary/aparigraha/) | [traditions/jainism](traditions/jainism.md) | 2026-12-23 |
 | 5 | [Journalism Trust Initiative, The JTI standard](https://journalismtrustinitiative.org/) | [specific/journalism](specific/journalism/README.md) | 2026-11-22 |
 | 5 | [Nordic Tax Journal, Knuutinen, Corporate Social Responsibility, Taxation and Aggressive Tax Planning](https://reference-global.com/article/10.1515/ntaxj-2014-0003) | [specific/business](specific/business/README.md) | 2026-11-22 |
 | 5 | [Open Source Initiative, The Open Source Definition](https://opensource.org/osd) | [specific/software](specific/software/README.md) | 2026-11-22 |
@@ -942,7 +942,7 @@ This file is generated from [sources.csv](sources.csv) by `python3 scripts/rank.
 | 5 | [RAND, Zero Days, Thousands of Nights](https://www.rand.org/pubs/research_reports/RR1751.html) | [specific/security](specific/security/README.md) | 2026-11-22 |
 | 5 | [Rotary Finland, The Four-Way Test](https://rotary.fi/en/join-in/the-four-way-test/) | [general/reasoning](general/reasoning.md) | 2026-11-22 |
 | 5 | [St John Ambulance, First aid advice](https://www.sja.org.uk/first-aid-advice/) | [general/harm-and-care](general/harm-and-care.md) | 2026-11-22 |
-| 5 | [Step UP!, Additional Strategies for Effective Helping](https://stepupprogram.org/how/additional-strategies-for-effective-helping/) | [general/responsibility](general/responsibility.md) | 2026-11-22 |
+| 5 | [Step UP!, Additional Strategies for Effective Helping](https://stepupprogram.org/how/additional-strategies-for-effective-helping/) | [general/responsibility](general/responsibility.md) | 2026-12-23 |
 | 5 | [The Embassy of Good Science, Main page](https://embassy.science/wiki/Main_Page) | [specific/research](specific/research/README.md) | 2026-11-22 |
 | 5 | [UK Safer Internet Centre, Misinformation](https://saferinternet.org.uk/online-issue/misinformation) | [specific/online](specific/online/README.md) | 2026-11-22 |
 | 5 | [VIA Institute on Character, About](https://www.viacharacter.org/about) | [general/character](general/character.md) | 2026-11-22 |

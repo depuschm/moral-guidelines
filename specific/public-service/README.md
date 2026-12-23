@@ -52,4 +52,4 @@ Questions on which serious traditions or experts disagree. These guidelines don'
 ## Tutorials and further reading
 
 - `8` [Stanford Encyclopedia of Philosophy, Corruption](https://plato.stanford.edu/entries/corruption/): what corruption is, personal and institutional corruption, theories of political corruption, and the integrity systems that public institutions use against it.
-- `6` [UNODC, Module Series on Anti-Corruption, Module 4: Public Sector Corruption](https://grace.unodc.org/grace/uploads/documents/academics/Anti-Corruption_Module_4_Public_Sector_Corruption.pdf) (PDF): a university teaching module on the forms, consequences and causes of public sector corruption, including in public procurement and state-owned enterprises, and on how to prevent it.
+- `6` [UNODC Module Series on Anti-Corruption, Module 4: Public Sector Corruption](https://grace.unodc.org/grace/uploads/documents/academics/Anti-Corruption_Module_4_Public_Sector_Corruption.pdf): a university teaching module on the forms, consequences and causes of public sector corruption, including in public procurement and state-owned enterprises, and on how to prevent it.
