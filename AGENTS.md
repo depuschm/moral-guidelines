@@ -24,3 +24,4 @@ Follow [CONTRIBUTING.md](CONTRIBUTING.md). The rules that matter most:
 5. **Score every new entry** following [RANKING.md](RANKING.md): sources in `sources.csv`, rules inline. Then run `python3 scripts/rank.py fix`, which assigns rule IDs. Never edit or reuse rule IDs by hand.
 6. Run `python3 scripts/check_citations.py` and `python3 scripts/rank.py check` after editing guideline files.
 7. When adding a domain folder, update the indexes in `README.md` and `specific/README.md` and the detection table in `skills/ethics-review/SKILL.md`. When adding a tradition, update `traditions/README.md` and `README.md`.
+8. **Don't edit files in `tooling/`.** It's a downloaded copy of [guidelines-tooling](https://github.com/depuschm/guidelines-tooling), which other guidelines repositories use too, and it's updated automatically. Change shared scripts and workflows there, and this repository's settings in `guidelines.toml`.

@@ -160,14 +160,17 @@ python3 scripts/check_citations.py                     # every list item and tab
 python3 scripts/rank.py check                          # scores, IDs, sort order, SOURCES.md and RULES.md
 python3 scripts/verify_sources.py                      # no broken or retired sources (needs network)
 python3 scripts/verify_sources.py --stale              # sources not verified in the last year
-lychee --config lychee.toml './**/*.md'                # links resolve (https://lychee.cli.rs/)
+lychee --config tooling/lychee.toml --config lychee.toml './**/*.md'   # links resolve (https://lychee.cli.rs/)
 claude plugin validate .                               # plugin and marketplace manifests are valid
 zizmor .                                               # workflow security audit (https://docs.zizmor.sh/)
 ```
 
+The first and third script, the shared link settings and the CI workflows are used by several guidelines repositories. They live in [guidelines-tooling](https://github.com/depuschm/guidelines-tooling). The scripts download its newest version into `tooling/`, which git ignores, and update it before each use. For lychee and the website, do that yourself first with `python3 scripts/shared.py`. To change something shared, change it in that repository. This repository's own settings are in [`guidelines.toml`](guidelines.toml).
+
 To preview the website, install the generator once and build or serve it:
 
 ```bash
+python3 scripts/shared.py                # downloads the shared settings into tooling/
 pip install -r requirements.txt
 python3 scripts/build_site.py            # builds build/site/ in strict mode, like CI
 python3 scripts/build_site.py --serve    # live preview at http://localhost:8000
